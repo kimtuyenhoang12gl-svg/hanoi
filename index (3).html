@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Liên hệ – Hà Nội</title>
+
+<style>
+/* ===== MÀU CHỦ ĐẠO: VÀNG MÙA THU ===== */
+:root{
+    --vang-thu: #f2b705;
+    --vang-dam: #d89c00;
+    --vang-nhat: #fff8e6;
+    --nau-nhe: #8a6d3b;
+    --trang: #ffffff;
+}
+
+/* ===== CHUNG ===== */
+body{
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--vang-nhat);
+    color: #333;
+}
+
+/* ===== HEADER ===== */
+header{
+    background: linear-gradient(90deg, #f7c948, #e0a800);
+    color: #4a3b00;
+    text-align: center;
+    padding: 28px;
+}
+
+header h1{
+    margin: 0;
+    font-size: 34px;
+    font-weight: 600;
+}
+
+/* ===== KHUNG CHÍNH ===== */
+.container{
+    max-width: 900px;
+    margin: 35px auto;
+    background-color: var(--trang);
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(216,156,0,0.25);
+}
+
+/* ===== TIÊU ĐỀ ===== */
+.container h2{
+    color: var(--nau-nhe);
+    font-weight: 600;
+    margin-bottom: 15px;
+    border-left: 6px solid var(--vang-thu);
+    padding-left: 12px;
+}
+
+/* ===== THÔNG TIN LIÊN HỆ ===== */
+.contact-info p{
+    line-height: 1.8;
+    font-size: 16.5px;
+    margin: 10px 0;
+}
+
+/* ===== FORM ===== */
+form{
+    margin-top: 25px;
+}
+
+label{
+    font-weight: 500;
+    color: #4a3b00;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 11px;
+    margin: 8px 0 16px;
+    border: 2px solid var(--vang-thu);
+    border-radius: 10px;
+    font-size: 15px;
+    background-color: #fffdf5;
+}
+
+textarea{
+    resize: none;
+    height: 120px;
+}
+
+button{
+    background-color: var(--vang-thu);
+    color: #4a3b00;
+    border: none;
+    padding: 12px 28px;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: var(--vang-dam);
+    color: white;
+    box-shadow: 0 0 14px rgba(216,156,0,0.6);
+}
+
+/* ===== NÚT QUAY VỀ ===== */
+.back{
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 26px;
+    background-color: var(--vang-thu);
+    color: #4a3b00;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.back:hover{
+    background-color: var(--vang-dam);
+    color: white;
+    box-shadow: 0 0 14px rgba(216,156,0,0.6);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>📞 Liên hệ Hà Nội</h1>
+</header>
+
+<div class="container">
+
+    <h2>📌 Thông tin liên hệ</h2>
+    <div class="contact-info">
+        <p>📍 <b>Địa chỉ:</b> Số 12 Lê Lai, Hoàn Kiếm, Hà Nội</p>
+        <p>📞 <b>Điện thoại:</b> 0243.8253636</p>
+        <p>📧 <b>Email:</b> thongtin@hanoi.gov.vn</p>
+    </div>
+
+    <h2>✍️ Gửi liên hệ</h2>
+    <form>
+        <label>Họ tên</label>
+        <input type="text" placeholder="Nhập họ và tên">
+
+        <label>Email</label>
+        <input type="email" placeholder="Nhập email của bạn">
+
+        <label>Nội dung</label>
+        <textarea placeholder="Nhập nội dung liên hệ..."></textarea>
+
+        <button type="submit">Gửi liên hệ</button>
+    </form>
+
+    <a class="back" href="index.html">⬅ Quay về Trang chủ</a>
+
+</div>
+
+</body>
+</html>

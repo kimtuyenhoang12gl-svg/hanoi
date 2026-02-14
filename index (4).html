@@ -1,0 +1,186 @@
+<style>
+/* ====== NỀN CHUNG ====== */
+body{
+    background: linear-gradient(135deg, #FFF6D5, #E8F3C8);
+    margin: 0;
+    padding: 0;
+}
+
+/* ====== KHỐI BÀI VIẾT ====== */
+.cuisine-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #FFFBEC;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* ====== NÚT QUAY VỀ ====== */
+.back-home {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 10px 18px;
+    background: #9ACD32;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    background: #7FA623;
+}
+
+/* ====== TIÊU ĐỀ ====== */
+.cuisine-title {
+    text-align: center;
+    font-size: 30px;
+    color: #5E7C16;
+    margin-bottom: 15px;
+}
+
+/* ====== GIỚI THIỆU ====== */
+.cuisine-intro {
+    text-align: center;
+    font-size: 16px;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+/* ====== MỖI MÓN ====== */
+.section {
+    display: flex;
+    align-items: center;
+    background: #FFFFFF;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    padding: 15px;
+    border-left: 6px solid #9ACD32;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+/* ====== KHUNG ẢNH BO TRÒN ====== */
+.frame {
+    flex: 0 0 180px;
+    height: 180px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #F2E7A1;
+    margin-right: 22px;
+    background: #fff;
+}
+
+.frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ====== CHỮ ====== */
+.section-content {
+    flex: 1;
+}
+
+.section-content h3 {
+    margin: 0 0 8px 0;
+    color: #5E7C16;
+    font-size: 22px;
+}
+
+.section-content p {
+    margin: 0;
+    font-size: 15px;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ====== NGUỒN ====== */
+.source-text {
+    text-align: center;
+    font-style: italic;
+    font-size: 0.9em;
+    color: #777;
+    margin-top: 30px;
+}
+
+/* ====== MOBILE ====== */
+@media (max-width: 600px) {
+    .section {
+        flex-direction: column;
+        text-align: center;
+    }
+    .frame {
+        margin: 0 0 15px 0;
+    }
+}
+</style>
+
+<div class="cuisine-container">
+
+    <!-- NÚT QUAY VỀ -->
+    <a href="index.html" class="back-home">⬅ Quay về trang chủ</a>
+
+    <h2 class="cuisine-title">🌼 Ẩm Thực Hà Nội</h2>
+    <p class="cuisine-intro">
+        Ẩm thực Hà Nội mang vẻ đẹp tinh tế, thanh tao nhưng đậm đà bản sắc.
+        Mỗi món ăn là một câu chuyện văn hóa gắn liền với nhịp sống Thủ đô.
+    </p>
+
+    <div class="section">
+        <div class="frame">
+            <img src="https://static.vinwonders.com/production/pho-bo-ha-noi.jpeg" alt="Phở Hà Nội">
+        </div>
+        <div class="section-content">
+            <h3>Phở Hà Nội</h3>
+            <p>
+                Phở Hà Nội nổi tiếng với nước dùng trong, ngọt thanh từ xương bò,
+                hòa quyện cùng bánh phở mềm và hương thơm của quế, hồi.
+            </p>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="frame">
+            <img src="https://static.vinwonders.com/production/bun-dau-mam-tom-ha-noi-12.jpg" alt="Bún đậu mắm tôm">
+        </div>
+        <div class="section-content">
+            <h3>Bún đậu mắm tôm</h3>
+            <p>
+                Món ăn dân dã quen thuộc với bún tươi, đậu phụ chiên giòn,
+                chả cốm ăn kèm mắm tôm pha đậm đà.
+            </p>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="frame">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTG77Aqt1EAStzFNkPqnyiQv0VFc32rgSUx6g&s" alt="Bún thang">
+        </div>
+        <div class="section-content">
+            <h3>Bún thang</h3>
+            <p>
+                Bún thang là món ăn cầu kỳ, thanh nhã,
+                thể hiện sự tinh tế trong văn hóa ẩm thực Hà Nội.
+            </p>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="frame">
+            <img src="https://cubes-asia.com/storage/blogs/2023/ca-phe-trung.jpg" alt="Cà phê trứng">
+        </div>
+        <div class="section-content">
+            <h3>Cà phê trứng</h3>
+            <p>
+                Sự kết hợp độc đáo giữa cà phê đen đậm và lớp kem trứng béo mịn,
+                tạo nên hương vị rất riêng của Hà Nội.
+            </p>
+        </div>
+    </div>
+
+    <p class="source-text">(Nguồn ảnh: Internet)</p>
+</div>

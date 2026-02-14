@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Giới thiệu Hà Nội</title>
+
+<style>
+/* ===== MÀU CHỦ ĐẠO: VÀNG + XANH CỐM ===== */
+:root{
+    --vang-thu: #f2c94c;
+    --vang-dam: #d4a017;
+    --vang-nhat: #fffbea;
+    --xanh-com: #cfe8b4;
+    --xanh-dam: #8fbf6b;
+    --nau-nhe: #5f6f52;
+    --trang: #ffffff;
+}
+
+/* ===== CÀI ĐẶT CHUNG ===== */
+body{
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--vang-nhat);
+    color: #333;
+}
+
+/* ===== HEADER ===== */
+header{
+    background: linear-gradient(90deg, var(--vang-thu), var(--xanh-com));
+    color: #4a3b00;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1{
+    margin: 0;
+    font-size: 36px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* ===== KHUNG NỘI DUNG ===== */
+.container{
+    max-width: 950px;
+    margin: 35px auto;
+    background-color: var(--trang);
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow:
+        0 10px 25px rgba(212,160,23,0.25),
+        0 0 0 6px var(--xanh-com);
+}
+
+/* ===== TIÊU ĐỀ PHẦN ===== */
+.container h2{
+    color: var(--nau-nhe);
+    font-weight: 600;
+    margin-bottom: 15px;
+    border-left: 6px solid var(--vang-thu);
+    padding-left: 12px;
+}
+
+/* ===== KHUNG GHÉP HÌNH + NỘI DUNG ===== */
+.section{
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+/* ===== KHUNG ẢNH ===== */
+.frame{
+    background: linear-gradient(
+        135deg,
+        var(--vang-thu),
+        var(--xanh-com)
+    );
+    padding: 12px;
+    border-radius: 16px;
+    box-shadow: 0 8px 18px rgba(143,191,107,0.35);
+}
+
+.frame img{
+    width: 260px;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+    border: 3px solid var(--trang);
+}
+
+/* ===== ĐOẠN VĂN ===== */
+.section p{
+    line-height: 1.85;
+    font-size: 16.5px;
+    text-align: justify;
+    flex: 1;
+    color: #3f3f3f;
+}
+
+/* ===== NGUỒN ẢNH ===== */
+.source{
+    font-size: 13px;
+    color: #777;
+    font-style: italic;
+    margin-top: -15px;
+    margin-bottom: 25px;
+}
+
+/* ===== NÚT QUAY VỀ ===== */
+.back{
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 26px;
+    background-color: var(--vang-thu);
+    color: #4a3b00;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.back:hover{
+    background-color: var(--xanh-dam);
+    color: white;
+    box-shadow: 0 0 14px rgba(143,191,107,0.6);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍁 Giới thiệu về Hà Nội 🍁</h1>
+</header>
+
+<div class="container">
+
+    <h2>1.1. Vị trí địa lý</h2>
+    <div class="section">
+        <div class="frame">
+            <img src="https://khudothi.vn/wp-content/uploads/2020/04/B%E1%BA%A3n-%C4%91%E1%BB%93-%C4%91%E1%BB%8Bnh-h%C6%B0%E1%BB%9Bng-ph%C3%A1t-tri%E1%BB%83n-kh%C3%B4ng-gian-H%C3%A0-N%E1%BB%99i-2020-%C4%91%E1%BA%BFn-2050.jpg" alt="Bản đồ Hà Nội">
+        </div>
+        <p>
+            Hà Nội là Thủ đô và là một trong hai đô thị loại đặc biệt của Việt Nam.
+            Thành phố nằm ở trung tâm vùng đồng bằng sông Hồng màu mỡ,
+            giữ vai trò quan trọng về chính trị, kinh tế và văn hóa của cả nước.
+            <br><br>
+            Hà Nội tiếp giáp với các tỉnh Thái Nguyên, Bắc Ninh, Hưng Yên,
+            Phú Thọ và Ninh Bình. Nơi đây có hệ thống sông ngòi phong phú
+            như sông Hồng, sông Đuống, sông Đáy, góp phần tạo nên
+            điều kiện tự nhiên thuận lợi cho sự phát triển.
+        </p>
+    </div>
+
+    <h2>1.2. Giới thiệu về Hà Nội – Khí hậu</h2>
+    <div class="section">
+        <div class="frame">
+            <img src="https://statics.vinpearl.com/mua-thu-ha-noi-1_1685027437.jpg" alt="Mùa thu Hà Nội">
+        </div>
+        <p>
+            Hà Nội mang đặc trưng khí hậu nhiệt đới gió mùa với bốn mùa rõ rệt:
+            Xuân – Hạ – Thu – Đông. Mỗi mùa đều mang một vẻ đẹp riêng,
+            góp phần tạo nên bản sắc độc đáo của Thủ đô.
+            <br><br>
+            Trong đó, mùa thu được xem là thời điểm đẹp nhất của Hà Nội
+            với thời tiết mát mẻ, nắng nhẹ, không khí trong lành
+            và khung cảnh nên thơ, trầm lắng.
+        </p>
+    </div>
+    <div class="source">(Nguồn ảnh: Internet)</div>
+
+    <a class="back" href="index.html">⬅ Quay về Trang chủ</a>
+
+</div>
+
+</body>
+</html>

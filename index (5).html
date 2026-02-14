@@ -1,0 +1,154 @@
+<style>
+/* ===== PHẦN ĐỊA ĐIỂM DU LỊCH ===== */
+.cuisine-container{
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fffef6;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(160,180,80,0.25);
+    font-family: "Segoe UI", sans-serif;
+}
+
+.cuisine-title{
+    text-align: center;
+    color: #556B2F;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.cuisine-intro{
+    text-align: center;
+    color: #666;
+    margin-bottom: 35px;
+    font-style: italic;
+}
+
+/* ===== MỖI ĐỊA ĐIỂM ===== */
+.section{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+/* KHUNG ẢNH NHỎ + BO TRÒN */
+.frame{
+    width: 160px;
+    height: 120px;
+    border-radius: 18px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #f7e27a, #cfe39a);
+    padding: 5px;
+    flex-shrink: 0;
+}
+
+.frame img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+/* NỘI DUNG CHỮ */
+.section-content h3{
+    margin: 0 0 8px;
+    color: #556B2F;
+    font-size: 20px;
+}
+
+.section-content p{
+    margin: 0;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* NGUỒN ẢNH */
+.source-text{
+    text-align: center;
+    font-style: italic;
+    color: #888;
+    margin-top: 20px;
+}
+
+/* NÚT QUAY VỀ */
+.back{
+    display: block;
+    width: fit-content;
+    margin: 30px auto 0;
+    padding: 12px 28px;
+    background: linear-gradient(90deg, #f2c94c, #b8d36b);
+    color: #4a4a00;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.back:hover{
+    background: linear-gradient(90deg, #e0b800, #9fc44d);
+    color: #fff;
+    box-shadow: 0 0 14px rgba(180,200,80,0.6);
+}
+
+/* MOBILE */
+@media (max-width: 600px){
+    .section{
+        flex-direction: column;
+        text-align: center;
+    }
+}
+</style>
+
+<div class="cuisine-container">
+
+    <h2 class="cuisine-title">📍 Địa điểm du lịch nổi bật tại Hà Nội</h2>
+    <p class="cuisine-intro">
+        Hà Nội – nơi hội tụ vẻ đẹp lịch sử, văn hóa và dấu ấn nghìn năm văn hiến.
+    </p>
+
+    <div class="section">
+        <div class="frame">
+            <img src="https://xesaoviet.com.vn/wp-content/uploads/2025/08/d.jpg" alt="Hồ Hoàn Kiếm">
+        </div>
+        <div class="section-content">
+            <h3>Hồ Hoàn Kiếm</h3>
+            <p>
+                Biểu tượng văn hóa – lịch sử của Thủ đô,
+                gắn với truyền thuyết vua Lê Lợi trả gươm cho thần Kim Quy.
+            </p>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="frame">
+            <img src="https://statics.vinpearl.com/van-mieu-mon-van-mieu-quoc-tu-giam_1752765402.jpg" alt="Văn Miếu Quốc Tử Giám">
+        </div>
+        <div class="section-content">
+            <h3>Văn Miếu – Quốc Tử Giám</h3>
+            <p>
+                Trường đại học đầu tiên của Việt Nam,
+                biểu tượng cho truyền thống hiếu học và tôn sư trọng đạo.
+            </p>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="frame">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/fd/L%C4%83ng_B%C3%A1c_-_NKS.jpg" alt="Lăng Chủ tịch Hồ Chí Minh">
+        </div>
+        <div class="section-content">
+            <h3>Lăng Chủ tịch Hồ Chí Minh</h3>
+            <p>
+                Nơi yên nghỉ của Chủ tịch Hồ Chí Minh,
+                thể hiện lòng biết ơn và sự kính trọng của nhân dân Việt Nam.
+            </p>
+        </div>
+    </div>
+
+    <p class="source-text">(Nguồn ảnh: Internet)</p>
+
+    <!-- NÚT QUAY VỀ TRANG CHỦ -->
+    <a class="back" href="index.html">⬅ Quay về trang chủ</a>
+
+</div>

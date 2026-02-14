@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tôi Yêu Hà Nội</title>
+    <style type="text/css">
+        *{font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-weight: 400;}
+        
+        .init{margin: 20px;
+            padding: 10px;
+            border-style: solid;
+            background-color: #FAF3E0; 
+            border-radius: 12px;
+            font-family: verdana;
+            font-size: 18px;
+            font-weight: 400;
+            color: #2D4F1E;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border-color: #556B2F;}
+
+        .header{display: flex;
+            background: linear-gradient(135deg, #FAEBD7, #F5DEB3);
+            padding: 10px;
+            align-items: center;
+            border-radius: 8px;}
+
+        .logo{flex: 1; text-align: center;}
+        .logo img{max-height: 120px; border-radius: 15px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);}
+
+        .title{ flex: 3; text-align: center; }
+
+        /* --- PHẦN TIÊU ĐỀ MỚI: TO, XANH CỐM VÀ LẤP LÁNH --- */
+        .title h1 {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 60px; /* Làm chữ to lên */
+            font-weight: 900;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin: 0;
+            /* Màu xanh cốm Hà Nội */
+            color: #8EBC10; 
+            position: relative;
+            display: inline-block;
+            /* Hiệu ứng đổ bóng tạo chiều sâu */
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1), 0 0 10px rgba(142, 188, 16, 0.3);
+            /* Hiệu ứng lấp lánh bằng Gradient */
+            background: linear-gradient(to right, #8EBC10 20%, #FFFACD 40%, #8EBC10 60%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shine 3s linear infinite;
+        }
+
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+        /* ------------------------------------------------ */
+
+        nav{background-color: #556B2F; 
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 20px;
+            justify-content: space-around;
+            align-items: center;
+            display: flex;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);}
+
+        nav a{ float: left;
+            display: block;
+            color: #ffffff;
+            border-radius: 6px;
+            transition: 0.3s;
+            text-align:center;
+            padding: 15px;
+            text-decoration:none;
+            font-family:'poppins', 'segoe ui', arial, sans-serif;
+            font-weight:500;
+            letter-spacing: 1px; }
+
+        .dropdown{float: left; overflow: hidden;}
+        .dropdown .dropbtn{font-size: 16px;
+            border: none;
+            outline: none;
+            color: #ffffff;
+            padding: 14px 16px;
+            background-color: inherit;
+            font-family: Tahoma;
+            margin: 0;
+            font-weight:500;
+            letter-spacing: 0.3px; }
+
+        .dropdown-content{display: none;
+            position: absolute;
+            background-color: #ffffff;
+            border-radius: 10px;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1; }
+
+        .dropdown-content a{
+            float: none;
+            color: #556B2F;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            text-align: left;
+            font-family: Tahoma;}
+
+        .dropdown-content a:hover{ background-color: #F5DEB3; color: #556B2F;}
+        .dropdown:hover .dropdown-content{ display: block;}
+
+        .main{ margin: 10px; display: flex; flex-wrap: wrap; padding: 10px; gap: 20px; }
+        .box{ flex: 1 1 calc(50% - 20px);
+            padding: 20px;
+            border: 1px solid #BDB76B;
+            box-sizing: border-box;
+            background-color: #ffffff;
+            color: #2D4F1E;
+            font-family: Verdana;
+            border-radius: 12px;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+            font-weight: 400;
+            line-height: 1.6;}
+
+        .box:hover{transform: translateY(-4px);}
+
+        .footer{ color: #556B2F; border-radius: 10px; padding: 20px; text-align: center; background-color: #FAEBD7; box-shadow: 0 -4px 10px rgba(0,0,0,0.08); font-family: Tahoma;}
+
+        body::before{content: ""; display: block; height: 10px; background: linear-gradient(90deg, #556B2F, #BDB76B);}
+
+        nav:hover a, nav:hover .dropbtn{ opacity: 0.45; transform: scale(0.95);}
+        nav a:hover, nav .dropbtn:hover{
+            opacity: 1;
+            transform: scale(1.1);
+            background-color: #6B8E23;
+            box-shadow: 0 0 15px rgba(107, 142, 35, 0.5);
+            z-index: 10;
+            color: white;}
+    </style>
+</head>
+<body>
+
+<div class="init header">
+    <div class="logo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Emblem_of_Hanoi.svg/960px-Emblem_of_Hanoi.svg.png" alt="TT 12A1">
+    </div>
+    <div class="title">
+        <h1>TÔI YÊU HÀ NỘI</h1>
+    </div>
+</div>
+
+<nav>
+    <a href="#">Trang chủ</a>
+    <a href="index (2).html">Giới thiệu</a>
+    <div class="dropdown">
+        <button class="dropbtn">Lựa chọn</button>
+        <div class="dropdown-content">
+            <a href="index (4).html">Ẩm thực</a>
+            <a href="index (5).html">Địa điểm</a>
+            <a href="index (6).html">Văn hóa</a>
+        </div>
+    </div>
+    <a href="index (3).html">Liên hệ</a>
+    <a href="index (7).html">Về chúng tôi</a>
+    <a href="https://ngoccs.edu.vn/" target="_blank">Giáo viên hướng dẫn</a>
+</nav>
+
+<div class="main">
+    <div class="box">
+        <h2 style="color: #556B2F;">🍁 HÀ NỘI YÊU THƯƠNG</h2>
+        <table>
+            <tr style="font-style: italic;">
+                <td width="400">
+                    "Đã lâu lắm không về thăm Hà Nội<br>
+                    Gió Tây Hồ nhẹ thổi ngát hương sen<br>
+                    Phố cổ rêu phong trầm mặc êm đềm<br>
+                    Mùa thu đến, lòng người thêm thương nhớ..."
+                </td>
+                <td style="padding-left: 20px; color: #6B8E23;">
+                
+                </td>
+            </tr>
+        </table>
+        <br>
+        <b style="color: #556B2F;">Trải nghiệm ẩm thực không thể bỏ qua:</b><br>
+        1. Phở bò gia truyền<br>
+        2. Bún đậu mắm tôm<br>
+        3. Bún thang Phố Cổ<br>
+        4. Cà phê trứng Giảng<br>
+        5. Chả cá Lã Vọng<br>
+        <p style="color:#556B2F; margin-top:15px;"><em>— Hà Nội mùa thu —</em></p>
+    </div>
+
+    <div class="box">
+        <h2 style="color: #556B2F;">🏯 HÌNH ẢNH DI TÍCH</h2>
+        <div style="display: flex; gap: 10px;">
+            <img src="https://static.vinwonders.com/production/ho-hoan-kiem-2.jpg" style="width:50%; border-radius: 8px; object-fit: cover;">
+            <img src="https://statics.vinpearl.com/van-mieu-mon-van-mieu-quoc-tu-giam_1752765402.jpg" style="width:50%; border-radius: 8px; object-fit: cover;">
+        </div>
+        <p style="color:#556B2F; font-weight: bold; margin-top:15px;">Hồ Gươm & Văn Miếu Quốc Tử Giám</p>
+    </div>
+
+    <div class="box">
+        <h2 style="color: #556B2F;">🎵 ÂM NHẠC</h2>
+        <p style="color:#556B2F;"><b>Bài hát: Hà Nội Niềm Tin và Hy Vọng</b></p>
+        <audio controls>
+            <source src="https://dl.dropboxusercontent.com/scl/fi/bej129wbiexq4n11st3aj/hanoi.mp3.mp3?rlkey=aod7ktsbvhtufqr83osrjwh09&st=jot85wic&dl=0" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div class="box">
+        <h2 style="color: #556B2F;">🎬 VIDEO TRẢI NGHIỆM</h2>
+        <p>Giai điệu Hà Nội qua giọng ca Diva Hồng Nhung</p>
+        <video controls style="width: 100%; height: auto; border-radius: 8px;">
+            <source src="https://www.flexclip.com/15274384/1770716553682-GIzs2dQhMX4wNRDwiviKdVUSmm1bWJyL.mp4?cc=share">
+        </video>
+    </div>
+</div>
+
+<div class="init" style="background-color:#FFFACD; border-color: #BDB76B;">
+    <p><b>✍ Đóng góp ý kiến về Hà Nội:</b></p>
+    <form>
+        <p>Họ và tên:<br>
+        <input type="text" style="width: 300px; padding: 5px;"></p>
+        <p>Email:<br>
+        <input type="email" style="width: 300px; padding: 5px;"></p>
+        <p>Ý kiến của bạn:<br>
+        <textarea rows="4" cols="50"></textarea></p>
+        <p>
+            <input type="submit" value="Gửi đi" style="padding: 10px 20px; background: #556B2F; color: white; border: none; border-radius: 5px;">
+            <input type="reset" value="Nhập lại" style="padding: 10px 20px;">
+        </p>
+    </form>
+</div>
+
+<div class="init footer">
+    <div style="color: #2D4F1E;">
+        <b>👥 NHÓM: Hoàng Thị Kim Tuyền – Phan Thị Kiều Trinh ❤</b>
+    </div>
+    <div style="color:#2D4F1E;">
+        📍 Địa chỉ: Lớp 12A1 – THPT Nguyễn Bỉnh Khiêm – Gia Lai
+    </div>
+    <div style="color:#2D4F1E;">
+        ✉ Email: kimtuyenhoang12gl@gmail.com và phanthikieutrinh20082008@gmail.com
+    </div>
+</div>
+
+</body>
+</html>
